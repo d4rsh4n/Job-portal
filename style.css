@@ -1,0 +1,76 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.navbar {
+    background-color: #ffffff;
+    padding: 20px;
+    border-bottom: 2px solid #ccc;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: blue;
+}
+
+.hero {
+    background-color: #0056b3;
+    color: white;
+    padding: 50px;
+    text-align: center;
+}
+
+.search-container {
+    margin-top: 20px;
+}
+
+.search-container input {
+    padding: 10px;
+    width: 250px;
+    border: 1px solid #ccc;
+}
+
+.search-btn {
+    padding: 10px 20px;
+    background-color: orange;
+    border: none;
+    cursor: pointer;
+}
+
+.container {
+    width: 80%;
+    margin: 20px auto;
+}
+
+
+.job-card {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.job-card h3 {
+    margin-top: 0;
+    color: #333;
+}
+
+.apply-btn {
+    background-color: white;
+    border: 1px solid blue;
+    color: blue;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+ 
+.cat-card {
+    display: inline-block;
+    background-color: #e7e7e7;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid #bbb;
+}
