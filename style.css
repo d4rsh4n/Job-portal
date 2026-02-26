@@ -1,76 +1,201 @@
+/* Minimalist / Clean Styling */
 body {
-    font-family: Arial, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     margin: 0;
-    background-color: #f0f0f0;
+    background-color: #fafafa;
+    color: #333;
+    line-height: 1.6;
 }
 
 .navbar {
-    background-color: #ffffff;
-    padding: 20px;
-    border-bottom: 2px solid #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 15px 5%;
+    border-bottom: 1px solid #eaeaea;
 }
 
 .logo {
-    font-size: 25px;
-    font-weight: bold;
-    color: blue;
+    font-size: 22px;
+    font-weight: 600;
+    color: #222;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #555;
+}
+
+.auth-buttons button {
+    margin-left: 10px;
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.auth-buttons .register-btn {
+    background-color: #222;
+    color: #fff;
+    border-color: #222;
 }
 
 .hero {
-    background-color: #0056b3;
-    color: white;
-    padding: 50px;
+    background-color: #fff;
+    padding: 60px 20px;
     text-align: center;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.hero h1 {
+    margin-top: 0;
+    font-size: 32px;
+    color: #111;
 }
 
 .search-container {
-    margin-top: 20px;
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
 }
 
 .search-container input {
-    padding: 10px;
-    width: 250px;
+    padding: 10px 15px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+.search-btn, .clear-btn {
+    padding: 10px 20px;
+    background-color: #222;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.clear-btn {
+    background-color: #eee;
+    color: #333;
     border: 1px solid #ccc;
 }
 
-.search-btn {
-    padding: 10px 20px;
-    background-color: orange;
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.section-title {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #222;
+    border-bottom: 1px solid #eaeaea;
+    padding-bottom: 10px;
+}
+
+.post-job-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #eaeaea;
+    border-radius: 4px;
+}
+
+.post-job-form input {
+    flex: 1 1 calc(50% - 15px);
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.submit-btn {
+    flex: 1 1 100%;
+    padding: 10px;
+    background-color: #222;
+    color: white;
     border: none;
     cursor: pointer;
+    border-radius: 4px;
+    font-size: 16px;
 }
 
-.container {
-    width: 80%;
-    margin: 20px auto;
+.job-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
 }
-
 
 .job-card {
-    background-color: white;
-    border: 1px solid #ddd;
-    padding: 15px;
-    margin-bottom: 15px;
+    background-color: #fff;
+    border: 1px solid #eaeaea;
+    padding: 20px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
-.job-card h3 {
-    margin-top: 0;
-    color: #333;
+.job-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
 }
 
-.apply-btn {
-    background-color: white;
-    border: 1px solid blue;
-    color: blue;
-    padding: 5px 10px;
+.job-card-header h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #111;
+}
+
+.company {
+    color: #555;
+    font-weight: 500;
+    margin: 0;
+}
+
+.details {
+    color: #666;
+    margin: 0;
+    font-size: 14px;
+}
+
+.job-actions {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.job-actions button {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
     cursor: pointer;
+    font-size: 13px;
+    background: #fff;
 }
 
- 
-.cat-card {
-    display: inline-block;
-    background-color: #e7e7e7;
-    padding: 10px;
-    margin: 5px;
-    border: 1px solid #bbb;
+.job-actions .apply-btn { 
+    background-color: #007bff; 
+    color: white; 
+    border-color: #007bff; 
+}
+
+.job-actions .edit-btn { 
+    background-color: #fff; 
+    color: #333; 
+}
+
+.job-actions .delete-btn { 
+    background-color: #dc3545; 
+    color: white; 
+    border-color: #dc3545; 
 }
